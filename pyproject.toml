@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patch-lite"
+version = "1.0.0"
+description = "Zero-dependency unified-diff parser and patch applier with context matching, create/delete, reverse, dry-run, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+patch-lite = "patch_lite.cli:main"
